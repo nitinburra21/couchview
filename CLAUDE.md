@@ -26,7 +26,7 @@ Why and details: [[412-one-command-setup-on-a-new-mac]] · [[411-reaching-couchv
 | 3 | Skeleton | done — 2026-09-25 (pre-approved) |
 | 4 | Build | done — 2026-09-25 (pre-approved); real capture verified: 2560×1440, H.264 High 5.1, ~57 fps, audio |
 | 5 | Test hard | done — 2026-09-25; 476 cases + ~57k fuzz ops; 4 real bugs (501–504) + 1 harness lesson (505) |
-| 6 | Ship | done — 2026-09-25; README, LICENSE, .gitignore, repo published **private** at github.com/nitinburra21/couchview on 2026-12-20, 601 app bundle |
+| 6 | Ship | done — 2026-09-25; README, LICENSE, .gitignore, repo at github.com/nitinburra21/couchview, **public** since 2026-12-20, 601 app bundle |
 | 7 | Teach it back | done — 2026-09-25; HCW-00…15 + HCW-99 |
 
 **Approval note:** Nitin approved Gate 2 and pre-approved every later gate on
