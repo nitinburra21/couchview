@@ -59,14 +59,14 @@ import Testing
 
     @Test(arguments: [
         ("abc", "abc", true), ("abc", "abd", false), ("abc", "ab", false), ("", "", false), ("a", "", false),
-        ("AgeUJu5laSBopKNMo_BJsA", "AgeUJu5laSBopKNMo_BJsA", true), ("AgeUJu5laSBopKNMo_BJsA", "AgeUJu5laSBopKNMo_BJsB", false),
+        ("TestTokenOnlyForTestsA", "TestTokenOnlyForTestsA", true), ("TestTokenOnlyForTestsA", "TestTokenOnlyForTestsB", false),
         ("\u{E9}", "e\u{301}", false),   // é precomposed vs decomposed: Swift calls them equal, the bytes differ
     ])
     func equality(_ a: String, _ b: String, _ equal: Bool) {
         #expect(Token.equal(a, b) == equal)
     }
 
-    @Test(arguments: ["", "short", "AgeUJu5laSBopKNMo_BJs+", "AgeUJu5laSBopKNMo_BJsAA", "AgeUJu5laSBopKNMo_BJs=", "ÄgeUJu5laSBopKNMo_BJsA"])
+    @Test(arguments: ["", "short", "TestTokenOnlyForTests+", "TestTokenOnlyForTestsAA", "TestTokenOnlyForTests=", "ÄestTokenOnlyForTestsA"])
     func rejectsMalformedSavedTokens(_ t: String) {
         #expect(!Token.isWellFormed(t))
     }

@@ -117,6 +117,7 @@ is linked from here, so the local graph of this note shows the whole project.
 - [[504-capture-errors-were-swallowed]] — ScreenCapture had an onError hook that nothing set, so if macOS stopped the capture the phone would show a frozen picture forever; the Controller now stops cleanly and the panel says why. Class — an error path with no listener.
 - [[505-a-test-client-shared-a-connection-pool]] — The protocol suite's first WebSocket after its HTTP probes died in 3 ms — not the server: Node's fetch and WebSocket share undici's keep-alive pool. HTTP probes now use node:http with no agent. Class — hidden shared state in test tooling.
 - [[507-manual-test-checklist]] — What no automated test here can check — Safari on iOS, the certificate install, sound and the silent switch, sleep, lip sync by eye, touch feel, permissions in the .app, and whether capture survives a muted Mac.
+- [[508-a-restart-was-refused-the-port]] — TIME_WAIT from the last viewer made a quick restart fail to bind; SO_REUSEADDR fixes it and still refuses a second live copy.
 
 ### Shipping — getting it off the workbench
 - [[600-github-upload-plan]] — The exact commands, in order, to put couchview on GitHub from nothing — git identity, init, a check that no key file is staged, the first commit, gh repo create, push — with what each does and what to expect.

@@ -111,7 +111,7 @@ final class Server: @unchecked Sendable {
         let app = Application(
             router: router,
             server: server,
-            configuration: .init(address: .hostname(host, port: port), serverName: nil, reuseAddress: false),
+            configuration: .init(address: .hostname(host, port: port), serverName: nil, reuseAddress: true),
             onServerRunning: { _ in bound.continuation.yield(); bound.continuation.finish() },
             logger: logger
         )
