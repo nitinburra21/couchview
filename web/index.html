@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <!-- Home Screen app without a manifest: the token must stay in the URL (couchpad's lesson). -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="couchview">
+  <meta name="theme-color" content="#000000">
+  <title>couchview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="screen" width="16" height="9"></canvas>
+  </div>
+  <div id="pad" aria-label="Mac screen"></div>
+  <div id="hint"></div>
+
+  <div id="overlay" class="show">
+    <div class="card">
+      <h1>couchview</h1>
+      <p id="message">Tap to connect</p>
+      <button id="go" type="button">Connect</button>
+      <p id="detail" class="small"></p>
+    </div>
+  </div>
+
+  <button id="more" type="button" aria-label="Controls">•••</button>
+  <div id="bar" hidden>
+    <button data-media="play" aria-label="Play or pause">⏯</button>
+    <button data-key="space" aria-label="Space">␣</button>
+    <button data-key="left" aria-label="Left arrow">←</button>
+    <button data-key="right" aria-label="Right arrow">→</button>
+    <button data-key="escape" aria-label="Escape">esc</button>
+    <button data-key="f" aria-label="F key">F</button>
+    <button data-media="volume_down" aria-label="Volume down">🔉</button>
+    <button data-media="volume_up" aria-label="Volume up">🔊</button>
+    <button id="mode" type="button">Direct</button>
+    <button id="fit" type="button">Fit</button>
+    <button id="statsToggle" type="button">i</button>
+  </div>
+  <pre id="stats" hidden></pre>
+
+  <script src="wire.js"></script>
+  <script src="clock.js"></script>
+  <script src="view.js"></script>
+  <script src="touch.js"></script>
+  <script src="gestures.js"></script>
+  <script src="player.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

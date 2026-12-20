@@ -1,0 +1,44 @@
+{
+  "_why": "One source of truth for the binary protocol. Swift's Wire.pack must produce these bytes and web/wire.js must read them back. notes/112-wire-protocol.md",
+  "config": {
+    "hex": "01800738040b617663312e3634303032610164002affe10000",
+    "width": 1920,
+    "height": 1080,
+    "codec": "avc1.64002a",
+    "avcC": [
+      1,
+      100,
+      0,
+      42,
+      255,
+      225,
+      0,
+      0
+    ]
+  },
+  "video": {
+    "key": true,
+    "pts": 1234567,
+    "data": [
+      0,
+      0,
+      0,
+      2,
+      101,
+      136
+    ],
+    "hex": "020187d6120000000000000000026588"
+  },
+  "audio": {
+    "pts": -5,
+    "rate": 48000,
+    "channels": 2,
+    "pcm": [
+      1,
+      -1,
+      32767,
+      -32768
+    ],
+    "hex": "0302000080bb0000fbffffffffffffff0100ffffff7f0080"
+  }
+}

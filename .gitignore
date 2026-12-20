@@ -1,0 +1,21 @@
+# SwiftPM
+.build/
+.swiftpm/
+Package.resolved.orig
+# The app bundle made by scripts/build.sh
+build/
+# macOS
+.DS_Store
+# Editors
+.vscode/
+*.xcodeproj/
+xcuserdata/
+# Obsidian workspace state (the notes themselves are committed)
+notes/.obsidian/workspace*.json
+notes/.obsidian/cache
+# Never commit keys: couchview keeps them in ~/Library/Application Support/couchview,
+# but guard against a stray copy.
+*.pem
+*.p12
+*.cer
+*.keychain-db
